@@ -2,10 +2,7 @@
 
 - **Tim** · Four Titude
 - **Tanggal** · 15-12-2026
-- **Peserta** · Saidina Ali Mu Arif Manalu
-                Erin Novia Tri Yutta
-                Tazkiya Mafaza Diyanti
-                Muhammad Faris Sasdiko
+- **Peserta** · Saidina Ali Mu Arif Manalu | Erin Novia Tri Yutta | Tazkiya Mafaza Diyanti | Muhammad Faris Sasdiko
 
 ## Aksi dari sprint sebelumnya
 
