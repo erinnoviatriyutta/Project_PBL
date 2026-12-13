@@ -1,8 +1,11 @@
 # Sprint Retrospective — Sprint [01]
 
-- **Tim** · [Nama tim]
-- **Tanggal** · [Tanggal]
-- **Peserta** · [Nama anggota Scrum Team yang hadir]
+- **Tim** · Four Titude
+- **Tanggal** · 15-12-2026
+- **Peserta** · Saidina Ali Mu Arif Manalu
+                Erin Novia Tri Yutta
+                Tazkiya Mafaza Diyanti
+                Muhammad Faris Sasdiko
 
 ## Aksi dari sprint sebelumnya
 
