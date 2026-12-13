@@ -8,7 +8,7 @@
 
 | Aksi | Hasil yang diamati | Keputusan |
 | --- | --- | --- |
-| [Aksi atau “Belum ada”] | [Hasil atau status] | [Lanjutkan, sesuaikan, atau selesai] |
+| [Belum ada karna ini sprint pertama] | [Hasil atau status] | [Lanjutkan, sesuaikan, atau selesai] |
 
 ## Refleksi cara kerja tim
 
