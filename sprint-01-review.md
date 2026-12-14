@@ -1,6 +1,6 @@
 # Sprint Review — Sprint [01]
 
-- **Tim** · [Nama tim]
+- **Tim** · Four Titude
 - **Periode sprint** · [Tanggal mulai – selesai]
 - **Tanggal review** · [Tanggal]
 - **Peserta** · [Nama dan peran, termasuk stakeholder yang hadir]
