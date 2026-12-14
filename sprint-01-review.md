@@ -1,9 +1,9 @@
 # Sprint Review — Sprint [01]
 
 - **Tim** · Four Titude
-- **Periode sprint** · [Tanggal mulai – selesai]
-- **Tanggal review** · [Tanggal]
-- **Peserta** · [Nama dan peran, termasuk stakeholder yang hadir]
+- **Periode sprint** · tanggal tu 2-12-2026 sampai 14-12-2026
+- **Tanggal review** · 15-12-2026
+- **Peserta** · |Tazkiya PO| Erin sm | Arid dan Faris dt |
 - **Sprint Goal** · [Berhasil digunakan admin untuk melihat rekap data, mengelola promo, menambah promo, mengelola diskon, menambah diskon, menghapus diskon, dan bisa digunakan penyewa untuk menyewa alat berat dan melihat diskon]
 - **Hasil Sprint Goal** · [Tercapai]
 
