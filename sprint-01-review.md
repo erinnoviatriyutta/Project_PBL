@@ -1,11 +1,12 @@
 # Sprint Review — Sprint [01]
 
-- **Tim** · [Nama tim]
+- **Tim** · [Faour Titude]
 - **Periode sprint** · [Tanggal mulai – selesai]
-- **Tanggal review** · [Tanggal]
+- **Tanggal review** · [15-12-2026]
 - **Peserta** · [Nama dan peran, termasuk stakeholder yang hadir]
-- **Sprint Goal** · [Tujuan sprint]
-- **Hasil Sprint Goal** · [Tercapai / belum tercapai, beserta alasannya]
+- **Sprint Goal** · [Berhasil digunakan admin untuk melihat rekap data, mengelola promo, menambah promo, mengelola diskon, menambah diskon, menghapus diskon, dan bisa digunakan penyewa untuk menyewa alat berat dan melihat diskon 
+]
+- **Hasil Sprint Goal** · [Tercapai]
 
 ## Hasil yang ditinjau
 
