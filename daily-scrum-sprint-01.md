@@ -10,4 +10,15 @@ jika relevan. Isi “Tidak ada” jika tidak ada hambatan.
 
 | Tanggal | Peserta | Progres menuju Sprint Goal | Rencana sampai Daily berikutnya | Hambatan dan tindak lanjut | Video YouTube |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-02 | Erin, Kiya, Arif, Faris | [Hasil sejak sesi terakhir dan nomor Issue/PBI] | [Langkah berikutnya dan siapa yang mengerjakan] | [Hambatan, tindak lanjut, dan PIC] | [Tonton rekaman](URL_VIDEO_YOUTUBE) |
+| 2026-12-02 | Erin, Kiya, Arif, Faris | Belum ada progres (sesi pertama sprint) | - Erin: Membuat activity diagram use case mengelola diskon - Kiya: Membuat activity diagram use case menyewa alat berat - Arif: Membuat coding use case mengelola promo - Faris: Membuat coding use case menambah diskon | Hambatan: Proses perhitungan promo saat penyewa menyewa alat berat masih belum selesai (Arif).Tindak lanjut: Melanjutkan penyelesaian logika perhitungan promo (PIC: Arif). | [Tonton rekaman](URL_VIDEO_YOUTUBE) |
+| 2026-12-02 | Erin, Kiya, Arif, Faris | Progres menuju Sprint Goal | Rencana sampai Daily berikutnya | Hambatan dan tindak lanjut | Video YouTube |
+| 2026-12-03 | Erin, Kiya, Arif, Faris | Progres menuju Sprint Goal | Rencana sampai Daily berikutnya | Hambatan dan tindak lanjut | Video YouTube |
+| 2026-12-04 | Erin, Kiya, Arif, Faris | Progres menuju Sprint Goal | Rencana sampai Daily berikutnya | Hambatan dan tindak lanjut | Video YouTube |
+| 2026-12-05 | Erin, Kiya, Arif, Faris | Progres menuju Sprint Goal | Rencana sampai Daily berikutnya | Hambatan dan tindak lanjut | Video YouTube |
+| 2026-12-07 | Erin, Kiya, Arif, Faris | Progres menuju Sprint Goal | Rencana sampai Daily berikutnya | Hambatan dan tindak lanjut | Video YouTube |
+| 2026-12-08 | Erin, Kiya, Arif, Faris | Progres menuju Sprint Goal | Rencana sampai Daily berikutnya | Hambatan dan tindak lanjut | Video YouTube |
+| 2026-12-09 | Erin, Kiya, Arif, Faris | Progres menuju Sprint Goal | Rencana sampai Daily berikutnya | Hambatan dan tindak lanjut | Video YouTube |
+| 2026-12-10 | Erin, Kiya, Arif, Faris | Progres menuju Sprint Goal | Rencana sampai Daily berikutnya | Hambatan dan tindak lanjut | Video YouTube |
+| 2026-12-11 | Erin, Kiya, Arif, Faris | Progres menuju Sprint Goal | Rencana sampai Daily berikutnya | Hambatan dan tindak lanjut | Video YouTube |
+| 2026-12-12 | Erin, Kiya, Arif, Faris | Progres menuju Sprint Goal | Rencana sampai Daily berikutnya | Hambatan dan tindak lanjut | Video YouTube |
+| 2026-12-14 | Erin, Kiya, Arif, Faris | Progres menuju Sprint Goal | Rencana sampai Daily berikutnya | Hambatan dan tindak lanjut | Video YouTube |
