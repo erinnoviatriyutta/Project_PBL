@@ -12,10 +12,7 @@
 
 | PBI | Skenario atau hasil yang ditinjau | Status | Bukti |
 | --- | --- | --- | --- |
-| [US10001] | [1. Admin dapat mengakses menu Rekap Data untuk melihat halaman Rekap Data Penyewaan.
-2. Admin dapat memfilter laporan dengan memilih Jenis Periode (per minggu, per bulan, atau per tahun) serta menentukan waktu spesifik (misalnya bulan dan tahun), lalu menekan tombol Tampilkan Rekap.
-3. Sistem menampilkan tabel Rincian Transaksi Penyewaan sesuai periode yang dipilih.
-4. Admin dapat mencetak laporan rekap data melalui tombol Cetak Rekap.
+| [US10001] | [1. Admin dapat mengakses menu Rekap Data untuk melihat halaman Rekap Data Penyewaan. 2. Admin dapat memfilter laporan dengan memilih Jenis Periode (per minggu, per bulan, atau per tahun) serta menentukan waktu spesifik (misalnya bulan dan tahun), lalu menekan tombol Tampilkan Rekap. 3. Sistem menampilkan tabel Rincian Transaksi Penyewaan sesuai periode yang dipilih. 4. Admin dapat mencetak laporan rekap data melalui tombol Cetak Rekap.
 ] | [Done] | [<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/97411a6b-6990-439b-8b10-5a02e39856ed" />
 ] |
 
