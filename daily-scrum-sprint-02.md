@@ -2,7 +2,7 @@
 
 - **Kelompok** · 1 Four Titude
 - **Periode sprint** · 15-12-2026 sampai 28-12-2026
-- **Sprint Goal** · [Tujuan sprint]
+- **Sprint Goal** · Berhasil digunakan admin untuk  mengelola pertanyaan, menambah pertanyaan, mengelola pengumuman, mengelola syarat dan ketentuan, menambah syarat dan ketentuan, mengelola cara sewa, menambah langkah dan berhasil digunakan penyewa untuk melihat promo alat berat.
 
 Tambahkan satu baris setelah setiap sesi. Cantumkan nomor Issue atau ID PBI
 jika relevan. Isi “Tidak ada” jika tidak ada hambatan.
