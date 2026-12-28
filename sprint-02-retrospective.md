@@ -1,7 +1,7 @@
-# Sprint Retrospective — Sprint [01]
+# Sprint Retrospective — Sprint [02]
 
-- **Tim** · [Nama tim]
-- **Tanggal** · [Tanggal]
+- **Tim** · FOUR TITUDE
+- **Tanggal** · 28-12-2026
 - **Peserta** · [Nama anggota Scrum Team yang hadir]
 
 ## Aksi dari sprint sebelumnya
