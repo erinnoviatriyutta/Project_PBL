@@ -22,7 +22,7 @@
 
 | Aksi yang disepakati | Penanggung jawab | Target | Cara memeriksa hasil | PBI Terkait |
 | --- | --- | --- | --- | --- |
-| Minimal 3 hari sebelum akhir sprint semua fitur utama sudah dalam tahap testing akhir. | Seluruh anggota tim | Seluruh PBI Sprint 03 |
+| Minimal 3 hari sebelum akhir sprint semua fitur utama sudah dalam tahap testing akhir. | Seluruh anggota tim | Seluruh PBI Sprint 03 | Pada H-3 sebelum Sprint 03 berakhir, semua task pengembangan fitur utama di board sudah berada di kolom Doing, dan hasil pengujian (test log) sudah mulai diisi tanpa ada bug kritis yang terlewat. | Seluruh PBI Sprint 03 |
 
 
 <!-- Fokus pada kejadian dan proses kerja tim. -->
