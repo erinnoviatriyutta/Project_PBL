@@ -15,13 +15,14 @@
 
 | Temuan | Kejadian yang diamati | Dampak |
 | --- | --- | --- |
-| Pertahankan | - Komunikasi dan kekompakan tim meningkat pesat, aktif berdiskusi di grup untuk menyelesaikan hambatan bersama.<br>- Pembagian peran dan koordinasi antara tim desain (Erin & Kiya) dan tim coding (Arif & Faris) semakin sinergis.<br>- Daily Scrum tetap konsisten, disiplin mencatat progress, serta pemantauan task di board berjalan tertib. | Pekerjaan lebih terintegrasi, hambatan teknis lebih cepat teratasi, dan rilis fitur Sprint 02 selesai tepat waktu. |
-| Perbaiki | - Manajemen waktu pengerjaan menjelang akhir sprint agak tergesa-gesa karena testing dan bug fixing baru dilakukan mendekati tenggat waktu.<br>- Dokumentasi API dan standarisasi kode/merge request terkadang kurang lengkap, sehingga sempat terjadi konflik kode saat integrasi. | Menyebabkan beban kerja menumpuk di akhir sprint dan risiko bug atau error yang terlewat saat deploy, serta menghabiskan waktu tambahan untuk troubleshooting konflik kode. |
+| Pertahankan |- Pembagian tugas tim terstruktur (activity diagram, sequence diagram, UI, dan database design oleh Erin & Kiya) dengan pengembangan fitur/coding, test design, text execution (Arif & Faris).<br>- Pelaksanaan Daily Scrum berjalan rutin dan konsisten mencatat progres serta hambatan setiap anggota.<br>- Pelaksaan mengerjakan tasknya sudah sesuai urutannya | Progres pengembangan fitur admin dan penyewa berjalan stabil sesuai Sprint Goal, serta memudahkan anggota tim memantau keterkaitan antara desain dan implementasi kode. |
+| Perbaiki | Kodingan yang sudah selesai dibuat tidak langsung dipush digithub | Tidak terlihat progres dalam pengerjaannya|
 
 ## Aksi perbaikan sprint berikutnya
 
 | Aksi yang disepakati | Penanggung jawab | Target | Cara memeriksa hasil | PBI Terkait |
 | --- | --- | --- | --- | --- |
-| [Perubahan cara kerja yang akan dicoba] | [Nama] | [Tanggal atau sprint] | [Indikator yang bisa diperiksa] | [ID PBI] |
+| Minimal 3 hari sebelum akhir sprint semua fitur utama sudah dalam tahap testing akhir. | Seluruh anggota tim | Seluruh PBI Sprint 03 |
+
 
 <!-- Fokus pada kejadian dan proses kerja tim. -->
