@@ -1,9 +1,8 @@
-# Sprint Retrospective — Sprint [02]
+# Sprint Retrospective — Sprint 02
 
 - **Tim** · FOUR TITUDE
 - **Tanggal** · 28-12-2026
-- **Peserta** · [Nama anggota Scrum Team yang hadir]
-
+- **Peserta** · Saidina Ali Mu Arif Manalu<br>Erin Novia Tri Yutta<br>Tazkiya Mafaza Diyanti<br>Muhammad Faris Sasdiko
 ## Aksi dari sprint sebelumnya
 
 | Aksi | Hasil yang diamati | Keputusan |
