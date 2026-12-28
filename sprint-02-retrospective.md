@@ -7,7 +7,7 @@
 
 | Aksi | Hasil yang diamati | Keputusan |
 | --- | --- | --- |
-| [Aksi atau “Belum ada”] | [Hasil atau status] | [Lanjutkan, sesuaikan, atau selesai] |
+| Meningkatkan kekompakan dan komunikasi aktif tim untuk saling membantu menyelesaikan hambatan yang terjadi | [Hasil atau status] | [Lanjutkan, sesuaikan, atau selesai] |
 
 ## Refleksi cara kerja tim
 
