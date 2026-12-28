@@ -14,7 +14,7 @@
 
 | Temuan | Kejadian yang diamati | Dampak |
 | --- | --- | --- |
-| Pertahankan |- Pembagian tugas tim terstruktur (activity diagram, sequence diagram, UI, dan database design oleh Erin & Kiya) dengan pengembangan fitur/coding (Arif & Faris).<br>- Pelaksanaan Daily Scrum berjalan rutin dan konsisten mencatat progres serta hambatan setiap anggota. | Progres pengembangan fitur admin dan penyewa berjalan stabil sesuai Sprint Goal, serta memudahkan anggota tim memantau keterkaitan antara desain dan implementasi kode. |
+| Pertahankan |- Pembagian tugas tim terstruktur (activity diagram, sequence diagram, UI, dan database design oleh Erin & Kiya) dengan pengembangan fitur/coding, test design, text execution (Arif & Faris).<br>- Pelaksanaan Daily Scrum berjalan rutin dan konsisten mencatat progres serta hambatan setiap anggota. | Progres pengembangan fitur admin dan penyewa berjalan stabil sesuai Sprint Goal, serta memudahkan anggota tim memantau keterkaitan antara desain dan implementasi kode. |
 | Perbaiki | - Terjadi kendala teknis berupa koneksi internet yang tidak stabil dan database yang sempat error saat pengerjaan coding.<br>- Kekompakan dan koordinasi antaranggota tim masih perlu ditingkatkan | Menghambat kecepatan penyelesaian coding pada hari-hari tertentu dan berisiko menunda proses pembuatan fitur yang sedang dikerjakan.<br>Memperlambat penyelesaian masalah secara bersama-sama, dan membuat beberapa pekerjaan terasa berjalan sendiri-sendiri. |
 
 ## Aksi perbaikan sprint berikutnya
