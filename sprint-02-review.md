@@ -4,7 +4,7 @@
 - **Periode sprint** · 15-12-2026 Sampai 28-12-2026
 - **Tanggal review** · 28-12-2026
 - **Peserta** · [Nama dan peran, termasuk stakeholder yang hadir]
-- **Sprint Goal** · [Tujuan sprint]
+- **Sprint Goal** · Berhasil digunakan admin untuk  mengelola pertanyaan, menambah pertanyaan, mengelola pengumuman, mengelola syarat dan ketentuan, menambah syarat dan ketentuan, mengelola cara sewa, menambah langkah dan berhasil digunakan penyewa untuk melihat promo alat berat.
 - **Hasil Sprint Goal** · [Tercapai / belum tercapai, beserta alasannya]
 
 ## Hasil yang ditinjau
