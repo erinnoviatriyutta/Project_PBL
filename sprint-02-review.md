@@ -1,8 +1,8 @@
-# Sprint Review — Sprint [01]
+# Sprint Review — Sprint 02
 
-- **Tim** · [Nama tim]
-- **Periode sprint** · [Tanggal mulai – selesai]
-- **Tanggal review** · [Tanggal]
+- **Tim** · FOUR TITUDE
+- **Periode sprint** · 15-12-2026 Sampai 28-12-2026
+- **Tanggal review** · 28-12-2026
 - **Peserta** · [Nama dan peran, termasuk stakeholder yang hadir]
 - **Sprint Goal** · [Tujuan sprint]
 - **Hasil Sprint Goal** · [Tercapai / belum tercapai, beserta alasannya]
