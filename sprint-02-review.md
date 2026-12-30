@@ -3,9 +3,9 @@
 - **Tim** · FOUR TITUDE
 - **Periode sprint** · 15-12-2026 Sampai 28-12-2026
 - **Tanggal review** · 28-12-2026
-- **Peserta** · [Nama dan peran, termasuk stakeholder yang hadir]
+- **Peserta** · Tazkiya Mafaza Diyanti PO<br>Erin Novia Tri Yutta SM<br> Yuni Wulandari ADmin Mitra
 - **Sprint Goal** · Berhasil digunakan admin untuk  mengelola pertanyaan, menambah pertanyaan, mengelola pengumuman, mengelola syarat dan ketentuan, menambah syarat dan ketentuan, mengelola cara sewa, menambah langkah dan berhasil digunakan penyewa untuk melihat promo alat berat.
-- **Hasil Sprint Goal** · [Tercapai / belum tercapai, beserta alasannya]
+- **Hasil Sprint Goal** · Tercapai
 
 ## Hasil yang ditinjau
 
